@@ -1,0 +1,19 @@
+{
+  "name": "newtaskform",
+  "version": "1.0.0",
+  "description": "trying to get the form working for another project",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/LucyMoore/newTaskForm.git"
+  },
+  "author": "L V Moore",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LucyMoore/newTaskForm/issues"
+  },
+  "homepage": "https://github.com/LucyMoore/newTaskForm#readme"
+}
